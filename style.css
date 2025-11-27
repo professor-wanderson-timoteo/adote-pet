@@ -1,0 +1,269 @@
+/* Paleta de Cores */
+:root {
+    --cor-principal: #2d87f0; /* Azul claro */
+    --cor-secundaria: #ffcb00; /* Amarelo */
+    --cor-texto: #333;
+    --cor-fundo: #f1f1f1;
+    --cor-botao: #ff5722;
+    --cor-botao-hover: #e64a19;
+    --cor-footer: #2c3e50;
+    --cor-footer-texto: #fff;
+}
+
+/* Estilo geral */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: var(--cor-fundo);
+    color: var(--cor-texto);
+    overflow-x: hidden;
+    font-size: 16px;
+}
+
+/* Container principal */
+.container {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* Cabeçalho */
+header {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    background-color: var(--cor-principal);
+    padding: 10px 0;
+    z-index: 10;
+}
+
+header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header .logo img {
+    height: 50px;
+}
+
+nav {
+    display: flex;
+    justify-content: flex-end;
+}
+
+nav ul {
+    display: flex;
+    justify-content: flex-end;
+}
+
+nav ul li {
+    list-style: none;
+    margin: 0 20px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+}
+
+nav ul li a:hover {
+    text-decoration: underline;
+}
+
+/* Seções */
+section {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    text-align: center;
+}
+
+/* Carrossel */
+.carousel {
+    position: relative;
+    width: 100%;
+    max-width: 1200px; /* Para garantir que o carrossel não ultrapasse a largura do container */
+    margin: 0 auto;
+    overflow: hidden;
+}
+
+.carousel-images {
+    display: flex;
+    transition: transform 1s ease;
+}
+
+.carousel-images img {
+    width: 100%;
+    height: auto;
+}
+
+/* Setas de navegação */
+.carousel-arrow {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background-color: rgba(0, 0, 0, 0.5);
+    color: white;
+    padding: 10px;
+    border: none;
+    cursor: pointer;
+    font-size: 24px;
+    z-index: 10;
+}
+
+.carousel-arrow.left {
+    left: 10px;
+}
+
+.carousel-arrow.right {
+    right: 10px;
+}
+
+.descricao-carrossel {
+    margin-top: 30px;
+    font-size: 18px;
+    color: var(--cor-principal);
+}
+
+
+/* Cards de Adoção */
+#cards {
+    padding: 20px;
+    text-align: center;
+}
+
+#cards h1 {
+    font-size: 36px;
+    margin-bottom: 30px;
+    color: var(--cor-principal);
+}
+
+.card-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    gap: 20px;
+}
+
+.card {
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    width: 220px;
+    padding: 20px;
+    text-align: center;
+}
+
+.card img {
+    border-radius: 8px;
+    width: 100%;
+}
+
+.card h3 {
+    margin-top: 10px;
+    color: var(--cor-principal);
+}
+
+.card p {
+    margin: 10px 0;
+}
+
+.card button {
+    background-color: var(--cor-botao);
+    border: none;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.card button:hover {
+    background-color: var(--cor-botao-hover);
+}
+
+/* Contato */
+#contato .content {
+    max-width: 600px;
+    width: 100%;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+}
+
+form label {
+    margin-bottom: 5px;
+    font-size: 16px;
+}
+
+form input, form textarea {
+    margin-bottom: 15px;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+form button {
+    padding: 10px;
+    background-color: var(--cor-botao);
+    border: none;
+    border-radius: 5px;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+form button:hover {
+    background-color: var(--cor-botao-hover);
+}
+
+/* Rodapé */
+footer {
+    background-color: var(--cor-footer);
+    color: var(--cor-footer-texto);
+    padding: 20px 0;
+}
+
+footer .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+footer .logo img {
+    height: 40px;
+}
+
+footer .social-links {
+    display: flex;
+}
+
+footer .social-links a {
+    color: var(--cor-footer-texto);
+    margin-left: 15px;
+    text-decoration: none;
+    font-size: 20px;
+}
+
+footer .social-links a:hover {
+    color: var(--cor-secundaria);
+}
+  
+
+@media (max-width: 768px) {
+    .carousel-images img {
+        width: 100%; /* Ocupa toda a largura na tela de dispositivos móveis */
+    }
+}

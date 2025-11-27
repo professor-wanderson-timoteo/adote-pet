@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Adote Um Pet</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="container">
+      <div class="logo">
+        <img src="images/logo.jpg" alt="Logo Adote Um Pet">
+        <span>Adote Um Pet</span>
+      </div>
+      <nav>
+        <ul>
+          <li><a href="#inicio" aria-label="Ir para Início">Início</a></li>
+          <li><a href="#sobre" aria-label="Ir para Sobre Nós">Sobre</a></li>
+          <li><a href="#cards" aria-label="Ir para Animais para Adoção">Animais para Adoção</a></li>
+          <li><a href="#contato" aria-label="Ir para Contato">Contato</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Seção Início -->
+<section id="inicio">
+    <div class="container">
+      <div class="carousel">
+        <div class="carousel-images">
+            <img src="images/1.png" alt="Pet 1">
+            <img src="images/2.png" alt="Pet 2">
+            <img src="images/3.png" alt="Pet 3">
+            <img src="images/4.png" alt="Pet 4">
+        </div>
+        <button class="carousel-arrow left" id="prevBtn">&#10094;</button> <!-- Setinha para a esquerda -->
+        <button class="carousel-arrow right" id="nextBtn">&#10095;</button> <!-- Setinha para a direita -->
+      </div>
+      <p class="descricao-carrossel">Encontre o seu novo amigo de quatro patas! Adote um pet e faça a diferença na vida de um animal.</p>
+    </div>
+  </section>
+  
+
+  <!-- Seção Sobre -->
+  <section id="sobre">
+    <div class="container">
+      <h1>Sobre Adote Um Pet</h1>
+      <p>Adote Um Pet é uma organização dedicada à promoção da adoção responsável de animais. Nossa missão é conectar pessoas dispostas a oferecer um lar amoroso para animais de rua ou abandonados.</p>
+      <h2>Missão</h2>
+      <p>Proporcionar bem-estar para os animais, promovendo sua adoção de forma ética e responsável.</p>
+      <h2>Valores</h2>
+      <ul>
+        <li>Amor e Respeito aos animais</li>
+        <li>Responsabilidade na adoção</li>
+        <li>Transparência e ética em nossas ações</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Seção Cards de Adoção -->
+  <section id="cards">
+    <div class="container">
+      <h1>Animais para Adoção</h1>
+      <div class="card-container">
+        <!-- Cards de Adoção -->
+        <div class="card">
+          <img src="images/jeremy-bishop-IeL9Oo9a7uk-unsplash.jpg" alt="Pet 1">
+          <h3>Rex</h3>
+          <p>Raça: Labrador</p>
+          <p>Rex é um cão amigável e cheio de energia. Adote este companheiro fiel!</p>
+          <button>Adotar</button>
+        </div>
+        <div class="card">
+          <img src="images/clayton-malquist-N0cnWQxDpco-unsplash.jpg" alt="Pet 2">
+          <h3>Mel</h3>
+          <p>Raça: Beagle</p>
+          <p>Mel é uma cachorrinha doce e carinhosa, ideal para toda a família.</p>
+          <button>Adotar</button>
+        </div>
+        <div class="card">
+          <img src="images/daniel-xala-w13SDb5OpZY-unsplash.jpg" alt="Pet 3">
+          <h3>Simba</h3>
+          <p>Raça: Gato SRD</p>
+          <p>Simba é um gato independente, mas adora carinho e atenção.</p>
+          <button>Adotar</button>
+        </div>
+        <div class="card">
+          <img src="images/ekamelev-Adpsgy4JFIE-unsplash.jpg" alt="Pet 4">
+          <h3>Fluffy</h3>
+          <p>Raça: Persa</p>
+          <p>Fluffy é um gato calmo e adora um lugar quentinho para dormir.</p>
+          <button>Adotar</button>
+        </div>
+      </div>
+      <div class="card-container">
+        <!-- Cards de Adoção -->
+        <div class="card">
+          <img src="images/eric-han-WJ6fmN1D-h0-unsplash.jpg" alt="Pet 5">
+          <h3>Lucky</h3>
+          <p>Raça: Golden Retriever</p>
+          <p>Lucky é super ativo e adora brincar com outros cães!</p>
+          <button>Adotar</button>
+        </div>
+        <div class="card">
+          <img src="images/forest-simon-ZKbve9f7Mp4-unsplash.jpg" alt="Pet 6">
+          <h3>Luna</h3>
+          <p>Raça: Shih Tzu</p>
+          <p>Luna é uma cachorrinha dócil e tranquila, ótima para apartamento.</p>
+          <button>Adotar</button>
+        </div>
+        <div class="card">
+          <img src="images/jairo-alzate-sssxyuZape8-unsplash.jpg" alt="Pet 7">
+          <h3>Thor</h3>
+          <p>Raça: Pastor Alemão</p>
+          <p>Thor é inteligente, leal e adora se exercitar ao ar livre.</p>
+          <button>Adotar</button>
+        </div>
+        <div class="card">
+          <img src="images/jeremy-bishop-hppWAs2WTZU-unsplash.jpg" alt="Pet 8">
+          <h3>Minerva</h3>
+          <p>Raça: SRD</p>
+          <p>Minerva é uma gatinha independente, mas muito carinhosa quando quer.</p>
+          <button>Adotar</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Seção Contato -->
+  <section id="contato">
+    <div class="container">
+      <h1>Contato</h1>
+      <form action="submit_form.php" method="POST">
+        <label for="nome">Nome</label>
+        <input type="text" id="nome" name="nome" required>
+
+        <label for="email">E-mail</label>
+        <input type="email" id="email" name="email" required>
+
+        <label for="mensagem">Mensagem</label>
+        <textarea id="mensagem" name="mensagem" rows="5" required></textarea>
+
+        <button type="submit">Enviar</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Rodapé -->
+  <footer>
+    <div class="container">
+      <div class="logo">
+        <img src="https://via.placeholder.com/150x50.png?text=Adote+Um+Pet" alt="Logo Adote Um Pet">
+      </div>
+      <div class="social-links">
+        <a href="https://www.instagram.com" target="_blank">Instagram</a>
+        <a href="https://www.facebook.com" target="_blank">Facebook</a>
+        <a href="https://twitter.com" target="_blank">X (Twitter)</a>
+        <a href="https://www.tiktok.com" target="_blank">TikTok</a>
+      </div>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
